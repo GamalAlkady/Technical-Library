@@ -1,0 +1,117 @@
+.flex {
+    display: flex;
+}
+
+.flex-3{
+    flex: 0.333333;
+}
+
+.flex-column {
+    flex-direction: column;
+}
+
+.flex-wrap {
+    flex-wrap: wrap;
+}
+
+.justify-center {
+    justify-content: center;
+}
+
+.justify-between {
+    justify-content: space-between;
+}
+
+.justify-start {
+    justify-content: flex-start;
+}
+
+.justify-end {
+    justify-content: flex-end;
+}
+
+.items-center {
+    align-items: center;
+}
+
+.width-100 {
+    width: 100% !important;
+}
+
+.width-50 {
+    width: 50% !important;
+}
+
+.width-30 {
+    width: 30% !important;
+}
+
+.width-25 {
+    width: 25% !important;
+}
+
+.padding-0 {
+    padding: 0 !important;
+}
+
+.padding-1 {
+    padding: 0.5%;
+}
+
+.color-white {
+    color: white;
+}
+
+.button {
+    background-color: #ddd;
+    border: none;
+    color: black;
+    padding: 5px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 16px;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+.button:hover {
+    background-color: #f1f1f1;
+}
+
+.button-delete {
+    background-color: #ff0000b5;
+}
+
+.button-delete:hover {
+    background-color: #ff000085;
+}
+
+.alert {
+    background-color: aqua;
+    width: 100%;
+    text-align: center;
+    font-size: 1.5rem;
+}
+
+.alert-input {
+    font-size: 1rem;
+    color: red;
+    margin-top: -11px;
+    padding-bottom: 10px;
+}
+
+.shadow {
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+.outline {
+    outline: aliceblue solid;
+}
+
+.border-img {
+    border: 1px solid #8080803d;
+    border-radius: 10px;
+}

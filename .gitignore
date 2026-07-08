@@ -1,0 +1,8 @@
+.env
+/vendor/
+public/uploads/*
+!public/uploads/books/.gitkeep
+!public/uploads/images/.gitkeep
+*.log
+.DS_Store
+.phpunit.result.cache
