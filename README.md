@@ -71,3 +71,7 @@ php -S localhost:8080 -t public
 ```
 
 Run tests with `./vendor/bin/phpunit`.
+
+## Repository Summary
+
+Framework-free PHP 8.1+ web app for cataloguing technical books by category, with MySQL/PDO, secure auth and PHPUnit tests.
